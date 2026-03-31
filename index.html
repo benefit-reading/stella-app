@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あなたの人生の章を知る</title>
+    <meta name="description" content="生年月日からあなたのステラナンバーとテイルイヤーを導き出し、現在の人生の章を解き明かします。">
+    <!-- Google Fonts: Noto Serif JP for premium feel, and Montserrat for numbers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Noto+Serif+JP:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>あなたの人生の章を知る</h1>
+            <p class="subtitle">Stella Number & Tail Year</p>
+        </header>
+
+        <main class="main-content">
+            <div class="card" id="input-section">
+                <form id="calc-form">
+                    <div class="input-group">
+                        <label for="dob">生年月日</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                    <button type="submit" class="btn primary-btn">診断する</button>
+                </form>
+            </div>
+
+            <div class="card hidden" id="result-section">
+                <div class="result-box">
+                    <p class="stella-label">ステラナンバー</p>
+                    <p class="stella-value" id="res-stella-number">-</p>
+                </div>
+                
+                <div class="chapter-box">
+                    <p class="chapter-label">現在の章</p>
+                    <h2 class="chapter-title" id="res-chapter-title">第-章「-」</h2>
+                    <p class="chapter-desc" id="res-chapter-desc">-</p>
+                </div>
+
+                <div class="cta-section">
+                    <p class="cta-message">
+                        この章は、今後の選択によって大きく流れが変わります。<br>
+                        詳しく知りたい方は、個別で読み解きます。
+                    </p>
+                    <div class="actions">
+                        <a href="https://coconala.com/services/4005481" target="_blank" rel="noopener noreferrer" class="btn cta-btn">あなた専用の鑑定を見る</a>
+                        <button type="button" class="text-btn" id="btn-recalc">もう一度占う</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Produced by ベネフィット・リーディング</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
