@@ -33,6 +33,28 @@ document.addEventListener('DOMContentLoaded', () => {
         { num: 21, name: "銀河", desc: "全く新しいスケールで、あなたの未来が創り出される次元です" }
     ];
 
+    const stellaNames = {
+        3: "GENERATOR 美の女帝",
+        4: "REIGNS 君臨する者",
+        5: "SHAMAN 伝導神",
+        6: "DEAREST 愛を与える者",
+        7: "VALKYRIE 黄金馬車",
+        8: "EUSTITIA 裁きの女神",
+        9: "ASTRONOMER 天文学者",
+        10: "PHARAOH 謎に包まれた存在",
+        11: "HARDY EXPLORER 屈強な冒険家",
+        12: "SAMURAI 侍魂",
+        13: "STARS MAKER 星を生む者",
+        14: "ALL THE RAGE 一世風靡",
+        15: "REVOLUTIONIST 革命家",
+        16: "TRANSFORMERS 龍神",
+        17: "THE HERO 優しき英雄",
+        18: "CLEVER THINKER 月の神",
+        19: "THE KING OF KING 世界皇帝",
+        20: "CELEBRATER 天使",
+        21: "THE CREATER 創造主"
+    };
+
     function calculateStellaNumber(dobString) {
         let digits = dobString.replace(/\D/g, '').split('').map(Number);
         let sum = digits.reduce((a, b) => a + b, 0);
@@ -68,7 +90,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const chapter = chapters.find(c => c.num === tailYear) || chapters[0];
 
-        resStellaNumber.textContent = stellaNumber;
+        const stellaName = stellaNames[stellaNumber] || "";
+        if (stellaName) {
+            resStellaNumber.innerHTML = `${stellaNumber}<br><span style="font-size: 1.1rem; font-family: var(--font-serif); color: var(--text-primary); font-weight: 300; display: block; margin-top: 0.5rem; letter-spacing: 0.05em; line-height: 1.4;">${stellaName}</span>`;
+        } else {
+            resStellaNumber.textContent = stellaNumber;
+        }
         resChapterTitle.textContent = `第${chapter.num}章「${chapter.name}」`;
         resChapterDesc.textContent = chapter.desc;
 
