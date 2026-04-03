@@ -252,6 +252,22 @@ body {
     padding: 1rem 0;
 }
 
+.footer-links {
+    margin-bottom: 1.5rem;
+}
+
+.footer-link {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: var(--text-primary);
+}
+
 .footer p {
     font-family: var(--font-sans);
     font-size: 0.7rem;
